@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "230897531264",
+    "project_id": "directfarm-29522",
+    "storage_bucket": "directfarm-29522.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230897531264:android:3daeff132adb03d1696965",
+        "android_client_info": {
+          "package_name": "com.example.directfarm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkG_ttRPlKdfiL37_lJRjmNGeTzK7Ikn0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230897531264:android:e0e180561759198a696965",
+        "android_client_info": {
+          "package_name": "com.example.openrouterchatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkG_ttRPlKdfiL37_lJRjmNGeTzK7Ikn0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
